@@ -1,0 +1,1034 @@
+2025-09-04 22:09:28,811 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-09-04 22:09:28,834 INFO o.a.j.JMeter: Loading user properties from: C:\apache-jmeter-5.6.3\bin\user.properties
+2025-09-04 22:09:28,835 INFO o.a.j.JMeter: Loading system properties from: C:\apache-jmeter-5.6.3\bin\system.properties
+2025-09-04 22:09:28,835 INFO o.a.j.JMeter: Setting JMeter property: jmeter.reportgenerator.overall_granularity=1000
+2025-09-04 22:09:28,840 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-09-04 22:09:28,840 INFO o.a.j.JMeter: Version 5.6.3
+2025-09-04 22:09:28,840 INFO o.a.j.JMeter: java.version=21.0.7
+2025-09-04 22:09:28,840 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2025-09-04 22:09:28,841 INFO o.a.j.JMeter: os.name=Windows 11
+2025-09-04 22:09:28,841 INFO o.a.j.JMeter: os.arch=amd64
+2025-09-04 22:09:28,841 INFO o.a.j.JMeter: os.version=10.0
+2025-09-04 22:09:28,841 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-09-04 22:09:28,841 INFO o.a.j.JMeter: java.awt.headless=true
+2025-09-04 22:09:28,841 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-09-04 22:09:28,841 INFO o.a.j.JMeter: Available Processors =8
+2025-09-04 22:09:28,852 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-09-04 22:09:28,852 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-09-04 22:09:28,852 INFO o.a.j.JMeter: JMeterHome=C:\apache-jmeter-5.6.3
+2025-09-04 22:09:28,852 INFO o.a.j.JMeter: user.dir  =C:\Users\wolfo\OneDrive\Desktop\CURSOS\BOOTCAMP AUTOMATIZACION QA\Modulo 7\Actividad Modular 7
+2025-09-04 22:09:28,853 INFO o.a.j.JMeter: PWD       =C:\Users\wolfo\OneDrive\Desktop\CURSOS\BOOTCAMP AUTOMATIZACION QA\Modulo 7\Actividad Modular 7
+2025-09-04 22:09:28,858 INFO o.a.j.JMeter: IP: 192.168.1.85 Name: Felipe-PC FullName: Felipe-PC
+2025-09-04 22:09:28,870 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Users\wolfo\OneDrive\Desktop\CURSOS\BOOTCAMP AUTOMATIZACION QA\Modulo 7\Actividad Modular 7\html-report-stress-test'
+2025-09-04 22:09:28,873 INFO o.a.j.s.FileServer: Default base='C:\Users\wolfo\OneDrive\Desktop\CURSOS\BOOTCAMP AUTOMATIZACION QA\Modulo 7\Actividad Modular 7'
+2025-09-04 22:09:28,875 INFO o.a.j.s.FileServer: Set new base='C:\Users\wolfo\OneDrive\Desktop\CURSOS\BOOTCAMP AUTOMATIZACION QA\Modulo 7\Actividad Modular 7\.'
+2025-09-04 22:09:29,065 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-09-04 22:09:29,098 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-09-04 22:09:29,102 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-09-04 22:09:29,104 INFO o.a.j.s.SaveService: Loading file: .\Actividad_Modular_7.jmx
+2025-09-04 22:09:29,169 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-09-04 22:09:29,169 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-09-04 22:09:29,169 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-09-04 22:09:29,169 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-09-04 22:09:29,170 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-09-04 22:09:29,170 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-09-04 22:09:29,215 INFO o.a.j.JMeter: Creating summariser <summary>
+2025-09-04 22:09:29,220 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2025-09-04 22:09:29,221 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: results-stress-test.jtl
+2025-09-04 22:09:29,221 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2025-09-04 22:09:29,221 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2025-09-04 22:09:29,225 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2025-09-04 22:09:29,227 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2025-09-04 22:09:29,227 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2025-09-04 22:09:29,227 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2025-09-04 22:09:29,227 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2025-09-04 22:09:29,227 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2025-09-04 22:09:29,228 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2025-09-04 22:09:29,228 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2025-09-04 22:09:29,228 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2025-09-04 22:09:29,233 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2025-09-04 22:09:29,233 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-09-04 22:09:29,233 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2025-09-04 22:09:29,233 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2025-09-04 22:09:29,233 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2025-09-04 22:09:29,234 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2025-09-04 22:09:29,234 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-09-04 22:09:29,234 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-09-04 22:09:29,234 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-09-04 22:09:29,234 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-09-04 22:09:29,235 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2025-09-04 22:09:29,235 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2025-09-04 22:09:29,236 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2025-09-04 22:09:29,236 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2025-09-04 22:09:29,236 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2025-09-04 22:09:29,236 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2025-09-04 22:09:29,249 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-09-04 22:09:29,249 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-09-04 22:09:29,249 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-09-04 22:09:29,255 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-09-04 22:09:29,255 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-09-04 22:09:29,344 INFO o.a.j.JMeter: Running test (1757038169344)
+2025-09-04 22:09:29,360 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Stress  Test
+2025-09-04 22:09:29,360 INFO o.a.j.e.StandardJMeterEngine: Starting 300 threads for group Stress  Test.
+2025-09-04 22:09:29,360 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-09-04 22:09:29,360 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=300 ramp-up=5 delayedStart=false
+2025-09-04 22:09:29,367 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-09-04 22:09:29,368 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-09-04 22:09:29,368 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-09-04 22:09:29,368 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-09-04 22:09:29,566 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-09-04 22:09:29,566 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-09-04 22:09:29,676 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-1
+2025-09-04 22:09:29,681 INFO o.a.j.s.FileServer: Stored: C:/Users/wolfo/OneDrive/Desktop/CURSOS/BOOTCAMP AUTOMATIZACION QA/Modulo 7/Actividad Modular 7/CSV_de_IDs_para_JSONPlaceholder.csv
+2025-09-04 22:09:29,692 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-2
+2025-09-04 22:09:29,704 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-3
+2025-09-04 22:09:29,723 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-4
+2025-09-04 22:09:29,738 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-5
+2025-09-04 22:09:29,753 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-6
+2025-09-04 22:09:29,770 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-7
+2025-09-04 22:09:29,790 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-8
+2025-09-04 22:09:29,807 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-9
+2025-09-04 22:09:29,822 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-10
+2025-09-04 22:09:29,836 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-11
+2025-09-04 22:09:29,852 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-12
+2025-09-04 22:09:29,871 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-13
+2025-09-04 22:09:29,884 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-14
+2025-09-04 22:09:29,903 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-15
+2025-09-04 22:09:29,918 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-16
+2025-09-04 22:09:29,938 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-17
+2025-09-04 22:09:29,949 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-18
+2025-09-04 22:09:29,968 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-19
+2025-09-04 22:09:29,976 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = Felipe-PC
+2025-09-04 22:09:29,982 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-09-04 22:09:29,985 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-20
+2025-09-04 22:09:29,998 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-21
+2025-09-04 22:09:30,020 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-22
+2025-09-04 22:09:30,035 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-23
+2025-09-04 22:09:30,057 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-24
+2025-09-04 22:09:30,067 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-25
+2025-09-04 22:09:30,083 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-26
+2025-09-04 22:09:30,087 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2025-09-04 22:09:30,092 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2025-09-04 22:09:30,092 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2025-09-04 22:09:30,102 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-27
+2025-09-04 22:09:30,115 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-28
+2025-09-04 22:09:30,134 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-29
+2025-09-04 22:09:30,150 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-30
+2025-09-04 22:09:30,164 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-31
+2025-09-04 22:09:30,180 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-32
+2025-09-04 22:09:30,193 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-33
+2025-09-04 22:09:30,211 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-34
+2025-09-04 22:09:30,218 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2025-09-04 22:09:30,225 INFO o.a.j.u.SSLManager: KeyStore created OK
+2025-09-04 22:09:30,225 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2025-09-04 22:09:30,226 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-35
+2025-09-04 22:09:30,243 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-36
+2025-09-04 22:09:30,261 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-37
+2025-09-04 22:09:30,278 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-38
+2025-09-04 22:09:30,295 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-39
+2025-09-04 22:09:30,309 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-40
+2025-09-04 22:09:30,325 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-41
+2025-09-04 22:09:30,341 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-42
+2025-09-04 22:09:30,355 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-43
+2025-09-04 22:09:30,380 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-44
+2025-09-04 22:09:30,388 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-45
+2025-09-04 22:09:30,408 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-46
+2025-09-04 22:09:30,427 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-47
+2025-09-04 22:09:30,436 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-48
+2025-09-04 22:09:30,458 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-49
+2025-09-04 22:09:30,471 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-50
+2025-09-04 22:09:30,487 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-51
+2025-09-04 22:09:30,503 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-52
+2025-09-04 22:09:30,522 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-53
+2025-09-04 22:09:30,540 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-54
+2025-09-04 22:09:30,556 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-55
+2025-09-04 22:09:30,571 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-56
+2025-09-04 22:09:30,586 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-57
+2025-09-04 22:09:30,613 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-58
+2025-09-04 22:09:30,629 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-59
+2025-09-04 22:09:30,632 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-60
+2025-09-04 22:09:30,652 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-61
+2025-09-04 22:09:30,693 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-63
+2025-09-04 22:09:30,705 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-62
+2025-09-04 22:09:30,706 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-64
+2025-09-04 22:09:30,717 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-65
+2025-09-04 22:09:30,733 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-66
+2025-09-04 22:09:30,752 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-67
+2025-09-04 22:09:30,764 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-68
+2025-09-04 22:09:30,783 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-69
+2025-09-04 22:09:30,800 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-70
+2025-09-04 22:09:30,818 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-71
+2025-09-04 22:09:30,836 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-72
+2025-09-04 22:09:30,849 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-73
+2025-09-04 22:09:30,875 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-74
+2025-09-04 22:09:30,887 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-75
+2025-09-04 22:09:30,899 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-76
+2025-09-04 22:09:30,912 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-77
+2025-09-04 22:09:30,929 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-78
+2025-09-04 22:09:30,945 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-79
+2025-09-04 22:09:30,967 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-80
+2025-09-04 22:09:30,978 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-81
+2025-09-04 22:09:30,995 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-82
+2025-09-04 22:09:31,013 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-83
+2025-09-04 22:09:31,031 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-84
+2025-09-04 22:09:31,047 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-85
+2025-09-04 22:09:31,065 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-86
+2025-09-04 22:09:31,080 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-87
+2025-09-04 22:09:31,096 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-88
+2025-09-04 22:09:31,111 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-89
+2025-09-04 22:09:31,129 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-90
+2025-09-04 22:09:31,143 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-91
+2025-09-04 22:09:31,161 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-92
+2025-09-04 22:09:31,182 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-93
+2025-09-04 22:09:31,194 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-94
+2025-09-04 22:09:31,208 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-95
+2025-09-04 22:09:31,225 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-96
+2025-09-04 22:09:31,242 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-97
+2025-09-04 22:09:31,260 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-98
+2025-09-04 22:09:31,277 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-99
+2025-09-04 22:09:31,294 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-100
+2025-09-04 22:09:31,311 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-101
+2025-09-04 22:09:31,327 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-102
+2025-09-04 22:09:31,350 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-103
+2025-09-04 22:09:31,371 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-104
+2025-09-04 22:09:31,377 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-105
+2025-09-04 22:09:31,392 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-106
+2025-09-04 22:09:31,412 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-107
+2025-09-04 22:09:31,427 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-108
+2025-09-04 22:09:31,441 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-109
+2025-09-04 22:09:31,459 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-110
+2025-09-04 22:09:31,479 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-111
+2025-09-04 22:09:31,494 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-112
+2025-09-04 22:09:31,509 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-113
+2025-09-04 22:09:31,526 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-114
+2025-09-04 22:09:31,543 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-115
+2025-09-04 22:09:31,559 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-116
+2025-09-04 22:09:31,575 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-117
+2025-09-04 22:09:31,591 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-118
+2025-09-04 22:09:31,607 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-119
+2025-09-04 22:09:31,628 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-120
+2025-09-04 22:09:31,641 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-121
+2025-09-04 22:09:31,658 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-122
+2025-09-04 22:09:31,675 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-123
+2025-09-04 22:09:31,693 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-124
+2025-09-04 22:09:31,697 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-125
+2025-09-04 22:09:31,712 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-126
+2025-09-04 22:09:31,728 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-127
+2025-09-04 22:09:31,741 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-128
+2025-09-04 22:09:31,761 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-129
+2025-09-04 22:09:31,778 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-130
+2025-09-04 22:09:31,788 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-131
+2025-09-04 22:09:31,806 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-132
+2025-09-04 22:09:31,822 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-133
+2025-09-04 22:09:31,839 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-134
+2025-09-04 22:09:31,855 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-135
+2025-09-04 22:09:31,870 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-136
+2025-09-04 22:09:31,888 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-137
+2025-09-04 22:09:31,907 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-138
+2025-09-04 22:09:31,921 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-139
+2025-09-04 22:09:31,935 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-140
+2025-09-04 22:09:31,955 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-141
+2025-09-04 22:09:31,972 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-142
+2025-09-04 22:09:31,986 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-143
+2025-09-04 22:09:32,001 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-144
+2025-09-04 22:09:32,021 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-145
+2025-09-04 22:09:32,042 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-146
+2025-09-04 22:09:32,066 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-147
+2025-09-04 22:09:32,089 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-149
+2025-09-04 22:09:32,095 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-148
+2025-09-04 22:09:32,115 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-150
+2025-09-04 22:09:32,149 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-151
+2025-09-04 22:09:32,157 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-153
+2025-09-04 22:09:32,167 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-154
+2025-09-04 22:09:32,170 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-152
+2025-09-04 22:09:32,211 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-155
+2025-09-04 22:09:32,211 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-156
+2025-09-04 22:09:32,226 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-157
+2025-09-04 22:09:32,235 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-158
+2025-09-04 22:09:32,287 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-161
+2025-09-04 22:09:32,309 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-162
+2025-09-04 22:09:32,363 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-165
+2025-09-04 22:09:32,373 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-166
+2025-09-04 22:09:32,397 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-159
+2025-09-04 22:09:32,399 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-160
+2025-09-04 22:09:32,401 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-163
+2025-09-04 22:09:32,403 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-164
+2025-09-04 22:09:32,416 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-169
+2025-09-04 22:09:32,420 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-167
+2025-09-04 22:09:32,429 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-168
+2025-09-04 22:09:32,430 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-170
+2025-09-04 22:09:32,449 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-171
+2025-09-04 22:09:32,469 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-172
+2025-09-04 22:09:32,478 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-173
+2025-09-04 22:09:32,497 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-174
+2025-09-04 22:09:32,511 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-175
+2025-09-04 22:09:32,530 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-176
+2025-09-04 22:09:32,550 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-177
+2025-09-04 22:09:32,568 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-178
+2025-09-04 22:09:32,602 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-179
+2025-09-04 22:09:32,605 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-180
+2025-09-04 22:09:32,616 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-181
+2025-09-04 22:09:32,631 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-182
+2025-09-04 22:09:32,643 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-183
+2025-09-04 22:09:32,663 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-184
+2025-09-04 22:09:32,683 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-185
+2025-09-04 22:09:32,700 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-186
+2025-09-04 22:09:32,721 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-187
+2025-09-04 22:09:32,735 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-188
+2025-09-04 22:09:32,749 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-189
+2025-09-04 22:09:32,762 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-190
+2025-09-04 22:09:32,779 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-191
+2025-09-04 22:09:32,797 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-192
+2025-09-04 22:09:32,811 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-193
+2025-09-04 22:09:32,826 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-194
+2025-09-04 22:09:32,844 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-195
+2025-09-04 22:09:32,859 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-196
+2025-09-04 22:09:32,886 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-197
+2025-09-04 22:09:32,894 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-198
+2025-09-04 22:09:32,909 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-199
+2025-09-04 22:09:32,926 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-200
+2025-09-04 22:09:32,946 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-201
+2025-09-04 22:09:32,961 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-202
+2025-09-04 22:09:32,979 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-203
+2025-09-04 22:09:32,996 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-204
+2025-09-04 22:09:33,002 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-206
+2025-09-04 22:09:33,007 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-205
+2025-09-04 22:09:33,015 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-207
+2025-09-04 22:09:33,033 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-208
+2025-09-04 22:09:33,048 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-209
+2025-09-04 22:09:33,064 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-210
+2025-09-04 22:09:33,083 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-211
+2025-09-04 22:09:33,097 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-212
+2025-09-04 22:09:33,112 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-213
+2025-09-04 22:09:33,133 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-214
+2025-09-04 22:09:33,147 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-215
+2025-09-04 22:09:33,164 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-216
+2025-09-04 22:09:33,180 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-217
+2025-09-04 22:09:33,200 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-218
+2025-09-04 22:09:33,219 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-219
+2025-09-04 22:09:33,236 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-220
+2025-09-04 22:09:33,245 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-221
+2025-09-04 22:09:33,262 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-222
+2025-09-04 22:09:33,280 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-223
+2025-09-04 22:09:33,298 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-224
+2025-09-04 22:09:33,312 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-225
+2025-09-04 22:09:33,332 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-226
+2025-09-04 22:09:33,348 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-227
+2025-09-04 22:09:33,363 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-228
+2025-09-04 22:09:33,378 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-229
+2025-09-04 22:09:33,396 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-230
+2025-09-04 22:09:33,412 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-231
+2025-09-04 22:09:33,431 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-232
+2025-09-04 22:09:33,443 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-233
+2025-09-04 22:09:33,461 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-234
+2025-09-04 22:09:33,479 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-235
+2025-09-04 22:09:33,495 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-236
+2025-09-04 22:09:33,511 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-237
+2025-09-04 22:09:33,528 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-238
+2025-09-04 22:09:33,546 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-239
+2025-09-04 22:09:33,561 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-240
+2025-09-04 22:09:33,579 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-241
+2025-09-04 22:09:33,596 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-242
+2025-09-04 22:09:33,611 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-243
+2025-09-04 22:09:33,627 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-244
+2025-09-04 22:09:33,644 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-245
+2025-09-04 22:09:33,662 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-246
+2025-09-04 22:09:33,681 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-247
+2025-09-04 22:09:33,697 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-248
+2025-09-04 22:09:33,712 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-249
+2025-09-04 22:09:33,729 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-250
+2025-09-04 22:09:33,744 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-251
+2025-09-04 22:09:33,759 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-252
+2025-09-04 22:09:33,777 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-253
+2025-09-04 22:09:33,792 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-254
+2025-09-04 22:09:33,808 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-255
+2025-09-04 22:09:33,827 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-256
+2025-09-04 22:09:33,843 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-257
+2025-09-04 22:09:33,861 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-258
+2025-09-04 22:09:33,876 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-259
+2025-09-04 22:09:33,892 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-260
+2025-09-04 22:09:33,910 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-261
+2025-09-04 22:09:33,926 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-262
+2025-09-04 22:09:33,945 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-263
+2025-09-04 22:09:33,958 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-264
+2025-09-04 22:09:33,975 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-265
+2025-09-04 22:09:33,991 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-266
+2025-09-04 22:09:34,011 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-267
+2025-09-04 22:09:34,026 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-268
+2025-09-04 22:09:34,044 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-269
+2025-09-04 22:09:34,059 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-270
+2025-09-04 22:09:34,076 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-271
+2025-09-04 22:09:34,093 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-272
+2025-09-04 22:09:34,110 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-273
+2025-09-04 22:09:34,126 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-274
+2025-09-04 22:09:34,145 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-275
+2025-09-04 22:09:34,159 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-276
+2025-09-04 22:09:34,177 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-277
+2025-09-04 22:09:34,192 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-278
+2025-09-04 22:09:34,209 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-279
+2025-09-04 22:09:34,227 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-280
+2025-09-04 22:09:34,243 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-281
+2025-09-04 22:09:34,261 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-282
+2025-09-04 22:09:34,278 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-283
+2025-09-04 22:09:34,293 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-284
+2025-09-04 22:09:34,309 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-285
+2025-09-04 22:09:34,326 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-286
+2025-09-04 22:09:34,344 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-287
+2025-09-04 22:09:34,359 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-288
+2025-09-04 22:09:34,378 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-289
+2025-09-04 22:09:34,392 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-290
+2025-09-04 22:09:34,408 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-291
+2025-09-04 22:09:34,424 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-292
+2025-09-04 22:09:34,441 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-293
+2025-09-04 22:09:34,460 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-294
+2025-09-04 22:09:34,473 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-295
+2025-09-04 22:09:34,490 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-296
+2025-09-04 22:09:34,507 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-297
+2025-09-04 22:09:34,521 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-298
+2025-09-04 22:09:34,539 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-299
+2025-09-04 22:09:34,555 INFO o.a.j.t.JMeterThread: Thread started: Stress  Test 1-300
+2025-09-04 22:09:40,604 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-25
+2025-09-04 22:09:40,605 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-25
+2025-09-04 22:09:40,639 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-48
+2025-09-04 22:09:40,639 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-48
+2025-09-04 22:09:40,823 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-23
+2025-09-04 22:09:40,823 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-23
+2025-09-04 22:09:40,906 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-15
+2025-09-04 22:09:40,906 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-15
+2025-09-04 22:09:40,907 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-4
+2025-09-04 22:09:40,907 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-4
+2025-09-04 22:09:40,981 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-41
+2025-09-04 22:09:40,981 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-41
+2025-09-04 22:09:40,990 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-22
+2025-09-04 22:09:40,990 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-22
+2025-09-04 22:09:41,061 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-12
+2025-09-04 22:09:41,061 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-12
+2025-09-04 22:09:41,077 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-44
+2025-09-04 22:09:41,077 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-44
+2025-09-04 22:09:41,078 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-27
+2025-09-04 22:09:41,078 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-27
+2025-09-04 22:09:41,090 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-21
+2025-09-04 22:09:41,090 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-21
+2025-09-04 22:09:41,117 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-51
+2025-09-04 22:09:41,118 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-51
+2025-09-04 22:09:41,141 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-46
+2025-09-04 22:09:41,141 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-46
+2025-09-04 22:09:41,151 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-10
+2025-09-04 22:09:41,151 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-10
+2025-09-04 22:09:41,158 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-18
+2025-09-04 22:09:41,158 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-18
+2025-09-04 22:09:41,163 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-31
+2025-09-04 22:09:41,163 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-31
+2025-09-04 22:09:41,206 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-6
+2025-09-04 22:09:41,206 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-6
+2025-09-04 22:09:41,296 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-83
+2025-09-04 22:09:41,296 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-83
+2025-09-04 22:09:41,336 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-43
+2025-09-04 22:09:41,336 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-43
+2025-09-04 22:09:41,339 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-55
+2025-09-04 22:09:41,339 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-55
+2025-09-04 22:09:41,394 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-64
+2025-09-04 22:09:41,394 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-64
+2025-09-04 22:09:41,459 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-67
+2025-09-04 22:09:41,459 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-67
+2025-09-04 22:09:41,476 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-26
+2025-09-04 22:09:41,477 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-26
+2025-09-04 22:09:41,484 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-56
+2025-09-04 22:09:41,485 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-56
+2025-09-04 22:09:41,487 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-14
+2025-09-04 22:09:41,487 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-14
+2025-09-04 22:09:41,508 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-52
+2025-09-04 22:09:41,509 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-52
+2025-09-04 22:09:41,509 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-37
+2025-09-04 22:09:41,509 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-37
+2025-09-04 22:09:41,527 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-84
+2025-09-04 22:09:41,527 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-84
+2025-09-04 22:09:41,537 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-63
+2025-09-04 22:09:41,537 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-63
+2025-09-04 22:09:41,570 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-82
+2025-09-04 22:09:41,570 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-82
+2025-09-04 22:09:41,579 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-11
+2025-09-04 22:09:41,579 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-11
+2025-09-04 22:09:41,591 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-47
+2025-09-04 22:09:41,591 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-47
+2025-09-04 22:09:41,600 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-17
+2025-09-04 22:09:41,600 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-17
+2025-09-04 22:09:41,604 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-13
+2025-09-04 22:09:41,604 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-13
+2025-09-04 22:09:41,623 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-8
+2025-09-04 22:09:41,623 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-8
+2025-09-04 22:09:41,647 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-1
+2025-09-04 22:09:41,647 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-1
+2025-09-04 22:09:41,647 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-29
+2025-09-04 22:09:41,647 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-29
+2025-09-04 22:09:41,651 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-38
+2025-09-04 22:09:41,651 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-38
+2025-09-04 22:09:41,683 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-5
+2025-09-04 22:09:41,683 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-35
+2025-09-04 22:09:41,683 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-5
+2025-09-04 22:09:41,683 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-35
+2025-09-04 22:09:41,693 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-20
+2025-09-04 22:09:41,693 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-20
+2025-09-04 22:09:41,722 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-115
+2025-09-04 22:09:41,722 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-115
+2025-09-04 22:09:41,723 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-40
+2025-09-04 22:09:41,723 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-40
+2025-09-04 22:09:41,729 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-16
+2025-09-04 22:09:41,729 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-16
+2025-09-04 22:09:41,735 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-42
+2025-09-04 22:09:41,735 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-42
+2025-09-04 22:09:41,793 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-72
+2025-09-04 22:09:41,793 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-72
+2025-09-04 22:09:41,799 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-88
+2025-09-04 22:09:41,799 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-88
+2025-09-04 22:09:41,840 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-39
+2025-09-04 22:09:41,841 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-39
+2025-09-04 22:09:41,863 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-65
+2025-09-04 22:09:41,863 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-65
+2025-09-04 22:09:41,892 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-36
+2025-09-04 22:09:41,894 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-36
+2025-09-04 22:09:41,901 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-3
+2025-09-04 22:09:41,901 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-3
+2025-09-04 22:09:41,939 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-49
+2025-09-04 22:09:41,939 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-49
+2025-09-04 22:09:41,952 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-70
+2025-09-04 22:09:41,953 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-70
+2025-09-04 22:09:41,956 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-108
+2025-09-04 22:09:41,956 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-108
+2025-09-04 22:09:42,013 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-95
+2025-09-04 22:09:42,013 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-95
+2025-09-04 22:09:42,019 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-91
+2025-09-04 22:09:42,019 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-91
+2025-09-04 22:09:42,020 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-28
+2025-09-04 22:09:42,020 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-28
+2025-09-04 22:09:42,030 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-58
+2025-09-04 22:09:42,030 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-58
+2025-09-04 22:09:42,037 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-53
+2025-09-04 22:09:42,037 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-53
+2025-09-04 22:09:42,050 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-69
+2025-09-04 22:09:42,050 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-69
+2025-09-04 22:09:42,053 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-2
+2025-09-04 22:09:42,053 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-2
+2025-09-04 22:09:42,099 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-103
+2025-09-04 22:09:42,099 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-103
+2025-09-04 22:09:42,102 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-73
+2025-09-04 22:09:42,102 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-73
+2025-09-04 22:09:42,129 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-116
+2025-09-04 22:09:42,130 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-116
+2025-09-04 22:09:42,179 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-54
+2025-09-04 22:09:42,179 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-54
+2025-09-04 22:09:42,179 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-30
+2025-09-04 22:09:42,179 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-30
+2025-09-04 22:09:42,180 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-80
+2025-09-04 22:09:42,180 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-80
+2025-09-04 22:09:42,197 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-102
+2025-09-04 22:09:42,198 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-102
+2025-09-04 22:09:42,202 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-7
+2025-09-04 22:09:42,202 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-7
+2025-09-04 22:09:42,215 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-96
+2025-09-04 22:09:42,215 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-96
+2025-09-04 22:09:42,221 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-74
+2025-09-04 22:09:42,221 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-74
+2025-09-04 22:09:42,247 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-60
+2025-09-04 22:09:42,247 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-60
+2025-09-04 22:09:42,247 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-87
+2025-09-04 22:09:42,247 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-87
+2025-09-04 22:09:42,249 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-19
+2025-09-04 22:09:42,249 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-19
+2025-09-04 22:09:42,253 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-76
+2025-09-04 22:09:42,253 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-76
+2025-09-04 22:09:42,259 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-61
+2025-09-04 22:09:42,259 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-61
+2025-09-04 22:09:42,285 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-75
+2025-09-04 22:09:42,285 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-75
+2025-09-04 22:09:42,307 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-45
+2025-09-04 22:09:42,307 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-45
+2025-09-04 22:09:42,317 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-24
+2025-09-04 22:09:42,317 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-24
+2025-09-04 22:09:42,351 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-9
+2025-09-04 22:09:42,351 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-9
+2025-09-04 22:09:42,359 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-90
+2025-09-04 22:09:42,359 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-90
+2025-09-04 22:09:42,386 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-94
+2025-09-04 22:09:42,386 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-94
+2025-09-04 22:09:42,388 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-50
+2025-09-04 22:09:42,389 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-50
+2025-09-04 22:09:42,402 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-33
+2025-09-04 22:09:42,402 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-33
+2025-09-04 22:09:42,403 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-32
+2025-09-04 22:09:42,403 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-32
+2025-09-04 22:09:42,416 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-77
+2025-09-04 22:09:42,416 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-77
+2025-09-04 22:09:42,423 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-59
+2025-09-04 22:09:42,425 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-59
+2025-09-04 22:09:42,432 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-71
+2025-09-04 22:09:42,432 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-71
+2025-09-04 22:09:42,468 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-81
+2025-09-04 22:09:42,468 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-81
+2025-09-04 22:09:42,501 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-57
+2025-09-04 22:09:42,501 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-57
+2025-09-04 22:09:42,503 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-105
+2025-09-04 22:09:42,503 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-105
+2025-09-04 22:09:42,509 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-62
+2025-09-04 22:09:42,509 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-62
+2025-09-04 22:09:42,514 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-107
+2025-09-04 22:09:42,514 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-107
+2025-09-04 22:09:42,518 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-124
+2025-09-04 22:09:42,518 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-124
+2025-09-04 22:09:42,523 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-134
+2025-09-04 22:09:42,523 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-134
+2025-09-04 22:09:42,565 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-128
+2025-09-04 22:09:42,565 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-128
+2025-09-04 22:09:42,576 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-104
+2025-09-04 22:09:42,576 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-104
+2025-09-04 22:09:42,585 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-79
+2025-09-04 22:09:42,585 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-79
+2025-09-04 22:09:42,611 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-98
+2025-09-04 22:09:42,611 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-98
+2025-09-04 22:09:42,626 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-93
+2025-09-04 22:09:42,626 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-93
+2025-09-04 22:09:42,639 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-68
+2025-09-04 22:09:42,639 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-68
+2025-09-04 22:09:42,686 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-111
+2025-09-04 22:09:42,686 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-111
+2025-09-04 22:09:42,701 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-114
+2025-09-04 22:09:42,701 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-114
+2025-09-04 22:09:42,712 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-125
+2025-09-04 22:09:42,712 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-125
+2025-09-04 22:09:42,721 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-100
+2025-09-04 22:09:42,721 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-100
+2025-09-04 22:09:42,724 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-66
+2025-09-04 22:09:42,724 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-66
+2025-09-04 22:09:42,725 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-121
+2025-09-04 22:09:42,726 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-121
+2025-09-04 22:09:42,771 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-188
+2025-09-04 22:09:42,771 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-188
+2025-09-04 22:09:42,799 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-117
+2025-09-04 22:09:42,799 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-117
+2025-09-04 22:09:42,833 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-34
+2025-09-04 22:09:42,833 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-34
+2025-09-04 22:09:42,847 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-89
+2025-09-04 22:09:42,847 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-89
+2025-09-04 22:09:42,865 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-175
+2025-09-04 22:09:42,865 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-175
+2025-09-04 22:09:42,868 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-130
+2025-09-04 22:09:42,868 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-130
+2025-09-04 22:09:42,899 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-127
+2025-09-04 22:09:42,899 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-127
+2025-09-04 22:09:42,903 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-112
+2025-09-04 22:09:42,903 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-112
+2025-09-04 22:09:42,910 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-109
+2025-09-04 22:09:42,910 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-109
+2025-09-04 22:09:42,935 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-86
+2025-09-04 22:09:42,935 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-86
+2025-09-04 22:09:42,940 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-156
+2025-09-04 22:09:42,940 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-156
+2025-09-04 22:09:42,946 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-137
+2025-09-04 22:09:42,946 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-137
+2025-09-04 22:09:42,973 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-139
+2025-09-04 22:09:42,973 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-139
+2025-09-04 22:09:42,985 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-119
+2025-09-04 22:09:42,985 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-119
+2025-09-04 22:09:42,989 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-131
+2025-09-04 22:09:42,989 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-131
+2025-09-04 22:09:43,025 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-78
+2025-09-04 22:09:43,025 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-78
+2025-09-04 22:09:43,036 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-120
+2025-09-04 22:09:43,036 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-120
+2025-09-04 22:09:43,100 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-145
+2025-09-04 22:09:43,100 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-145
+2025-09-04 22:09:43,104 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-92
+2025-09-04 22:09:43,104 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-92
+2025-09-04 22:09:43,130 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-99
+2025-09-04 22:09:43,130 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-99
+2025-09-04 22:09:43,146 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-97
+2025-09-04 22:09:43,146 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-97
+2025-09-04 22:09:43,162 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-187
+2025-09-04 22:09:43,162 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-187
+2025-09-04 22:09:43,174 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-85
+2025-09-04 22:09:43,174 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-85
+2025-09-04 22:09:43,188 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-135
+2025-09-04 22:09:43,188 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-135
+2025-09-04 22:09:43,191 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-140
+2025-09-04 22:09:43,191 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-140
+2025-09-04 22:09:43,219 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-118
+2025-09-04 22:09:43,219 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-118
+2025-09-04 22:09:43,238 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-182
+2025-09-04 22:09:43,238 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-182
+2025-09-04 22:09:43,261 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-230
+2025-09-04 22:09:43,261 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-230
+2025-09-04 22:09:43,276 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-176
+2025-09-04 22:09:43,276 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-176
+2025-09-04 22:09:43,280 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-174
+2025-09-04 22:09:43,280 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-174
+2025-09-04 22:09:43,289 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-136
+2025-09-04 22:09:43,289 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-136
+2025-09-04 22:09:43,295 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-158
+2025-09-04 22:09:43,295 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-158
+2025-09-04 22:09:43,321 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-123
+2025-09-04 22:09:43,321 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-123
+2025-09-04 22:09:43,342 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-154
+2025-09-04 22:09:43,342 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-154
+2025-09-04 22:09:43,359 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-168
+2025-09-04 22:09:43,359 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-168
+2025-09-04 22:09:43,363 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-181
+2025-09-04 22:09:43,363 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-181
+2025-09-04 22:09:43,377 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-163
+2025-09-04 22:09:43,377 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-163
+2025-09-04 22:09:43,384 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-152
+2025-09-04 22:09:43,384 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-152
+2025-09-04 22:09:43,390 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-126
+2025-09-04 22:09:43,390 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-126
+2025-09-04 22:09:43,401 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-173
+2025-09-04 22:09:43,401 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-173
+2025-09-04 22:09:43,415 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-155
+2025-09-04 22:09:43,415 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-155
+2025-09-04 22:09:43,415 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-201
+2025-09-04 22:09:43,415 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-201
+2025-09-04 22:09:43,431 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-106
+2025-09-04 22:09:43,431 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-106
+2025-09-04 22:09:43,440 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-169
+2025-09-04 22:09:43,440 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-169
+2025-09-04 22:09:43,445 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-171
+2025-09-04 22:09:43,445 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-171
+2025-09-04 22:09:43,454 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-165
+2025-09-04 22:09:43,454 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-165
+2025-09-04 22:09:43,459 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-132
+2025-09-04 22:09:43,459 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-132
+2025-09-04 22:09:43,463 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-151
+2025-09-04 22:09:43,463 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-151
+2025-09-04 22:09:43,506 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-160
+2025-09-04 22:09:43,507 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-160
+2025-09-04 22:09:43,510 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-179
+2025-09-04 22:09:43,510 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-179
+2025-09-04 22:09:43,520 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-110
+2025-09-04 22:09:43,520 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-110
+2025-09-04 22:09:43,540 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-138
+2025-09-04 22:09:43,540 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-138
+2025-09-04 22:09:43,571 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-122
+2025-09-04 22:09:43,571 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-122
+2025-09-04 22:09:43,573 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-166
+2025-09-04 22:09:43,573 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-166
+2025-09-04 22:09:43,587 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-143
+2025-09-04 22:09:43,587 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-143
+2025-09-04 22:09:43,591 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-194
+2025-09-04 22:09:43,591 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-194
+2025-09-04 22:09:43,595 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-153
+2025-09-04 22:09:43,595 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-153
+2025-09-04 22:09:43,617 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-147
+2025-09-04 22:09:43,617 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-147
+2025-09-04 22:09:43,631 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-159
+2025-09-04 22:09:43,631 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-159
+2025-09-04 22:09:43,647 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-146
+2025-09-04 22:09:43,647 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-146
+2025-09-04 22:09:43,660 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-101
+2025-09-04 22:09:43,660 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-101
+2025-09-04 22:09:43,688 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-113
+2025-09-04 22:09:43,688 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-113
+2025-09-04 22:09:43,748 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-247
+2025-09-04 22:09:43,748 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-247
+2025-09-04 22:09:43,753 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-205
+2025-09-04 22:09:43,753 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-205
+2025-09-04 22:09:43,759 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-167
+2025-09-04 22:09:43,759 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-167
+2025-09-04 22:09:43,767 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-189
+2025-09-04 22:09:43,767 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-189
+2025-09-04 22:09:43,768 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-161
+2025-09-04 22:09:43,768 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-161
+2025-09-04 22:09:43,793 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-184
+2025-09-04 22:09:43,793 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-184
+2025-09-04 22:09:43,802 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-218
+2025-09-04 22:09:43,802 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-218
+2025-09-04 22:09:43,827 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-142
+2025-09-04 22:09:43,827 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-142
+2025-09-04 22:09:43,839 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-207
+2025-09-04 22:09:43,839 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-207
+2025-09-04 22:09:43,850 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-177
+2025-09-04 22:09:43,850 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-177
+2025-09-04 22:09:43,866 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-157
+2025-09-04 22:09:43,867 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-157
+2025-09-04 22:09:43,874 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-185
+2025-09-04 22:09:43,875 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-185
+2025-09-04 22:09:43,888 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-199
+2025-09-04 22:09:43,888 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-199
+2025-09-04 22:09:43,897 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-172
+2025-09-04 22:09:43,897 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-172
+2025-09-04 22:09:43,903 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-148
+2025-09-04 22:09:43,903 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-148
+2025-09-04 22:09:43,903 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-197
+2025-09-04 22:09:43,903 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-197
+2025-09-04 22:09:43,927 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-192
+2025-09-04 22:09:43,927 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-192
+2025-09-04 22:09:44,002 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-212
+2025-09-04 22:09:44,003 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-212
+2025-09-04 22:09:44,024 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-183
+2025-09-04 22:09:44,024 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-183
+2025-09-04 22:09:44,029 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-164
+2025-09-04 22:09:44,029 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-164
+2025-09-04 22:09:44,032 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-217
+2025-09-04 22:09:44,032 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-217
+2025-09-04 22:09:44,036 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-162
+2025-09-04 22:09:44,037 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-162
+2025-09-04 22:09:44,043 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-273
+2025-09-04 22:09:44,043 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-273
+2025-09-04 22:09:44,059 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-133
+2025-09-04 22:09:44,059 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-133
+2025-09-04 22:09:44,071 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-210
+2025-09-04 22:09:44,071 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-210
+2025-09-04 22:09:44,089 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-196
+2025-09-04 22:09:44,089 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-196
+2025-09-04 22:09:44,094 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-234
+2025-09-04 22:09:44,094 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-234
+2025-09-04 22:09:44,095 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-211
+2025-09-04 22:09:44,095 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-211
+2025-09-04 22:09:44,102 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-186
+2025-09-04 22:09:44,102 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-186
+2025-09-04 22:09:44,130 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-221
+2025-09-04 22:09:44,130 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-221
+2025-09-04 22:09:44,131 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-203
+2025-09-04 22:09:44,131 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-203
+2025-09-04 22:09:44,146 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-249
+2025-09-04 22:09:44,147 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-249
+2025-09-04 22:09:44,166 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-220
+2025-09-04 22:09:44,166 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-220
+2025-09-04 22:09:44,166 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-144
+2025-09-04 22:09:44,166 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-144
+2025-09-04 22:09:44,178 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-191
+2025-09-04 22:09:44,178 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-191
+2025-09-04 22:09:44,179 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-216
+2025-09-04 22:09:44,179 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-216
+2025-09-04 22:09:44,200 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-190
+2025-09-04 22:09:44,200 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-190
+2025-09-04 22:09:44,212 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-150
+2025-09-04 22:09:44,212 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-150
+2025-09-04 22:09:44,214 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-261
+2025-09-04 22:09:44,214 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-261
+2025-09-04 22:09:44,251 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-200
+2025-09-04 22:09:44,251 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-200
+2025-09-04 22:09:44,278 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-204
+2025-09-04 22:09:44,278 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-204
+2025-09-04 22:09:44,286 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-250
+2025-09-04 22:09:44,286 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-250
+2025-09-04 22:09:44,287 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-213
+2025-09-04 22:09:44,288 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-213
+2025-09-04 22:09:44,295 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-208
+2025-09-04 22:09:44,295 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-208
+2025-09-04 22:09:44,307 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-141
+2025-09-04 22:09:44,307 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-141
+2025-09-04 22:09:44,313 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-170
+2025-09-04 22:09:44,313 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-170
+2025-09-04 22:09:44,351 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-198
+2025-09-04 22:09:44,351 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-198
+2025-09-04 22:09:44,361 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-245
+2025-09-04 22:09:44,361 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-245
+2025-09-04 22:09:44,376 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-129
+2025-09-04 22:09:44,376 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-129
+2025-09-04 22:09:44,420 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-225
+2025-09-04 22:09:44,420 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-225
+2025-09-04 22:09:44,426 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-242
+2025-09-04 22:09:44,426 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-242
+2025-09-04 22:09:44,439 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-241
+2025-09-04 22:09:44,439 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-241
+2025-09-04 22:09:44,442 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-209
+2025-09-04 22:09:44,442 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-209
+2025-09-04 22:09:44,447 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-227
+2025-09-04 22:09:44,447 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-227
+2025-09-04 22:09:44,448 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-149
+2025-09-04 22:09:44,448 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-149
+2025-09-04 22:09:44,459 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-235
+2025-09-04 22:09:44,459 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-235
+2025-09-04 22:09:44,501 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-283
+2025-09-04 22:09:44,501 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-283
+2025-09-04 22:09:44,524 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-219
+2025-09-04 22:09:44,524 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-219
+2025-09-04 22:09:44,535 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-193
+2025-09-04 22:09:44,535 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-193
+2025-09-04 22:09:44,584 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-226
+2025-09-04 22:09:44,585 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-226
+2025-09-04 22:09:44,587 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-246
+2025-09-04 22:09:44,587 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-246
+2025-09-04 22:09:44,612 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-253
+2025-09-04 22:09:44,612 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-253
+2025-09-04 22:09:44,621 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-231
+2025-09-04 22:09:44,621 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-231
+2025-09-04 22:09:44,646 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-180
+2025-09-04 22:09:44,646 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-180
+2025-09-04 22:09:44,648 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-252
+2025-09-04 22:09:44,648 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-252
+2025-09-04 22:09:44,656 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-232
+2025-09-04 22:09:44,656 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-232
+2025-09-04 22:09:44,680 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-228
+2025-09-04 22:09:44,680 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-228
+2025-09-04 22:09:44,717 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-206
+2025-09-04 22:09:44,717 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-206
+2025-09-04 22:09:44,733 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-236
+2025-09-04 22:09:44,733 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-236
+2025-09-04 22:09:44,753 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-289
+2025-09-04 22:09:44,753 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-289
+2025-09-04 22:09:44,811 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-251
+2025-09-04 22:09:44,811 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-251
+2025-09-04 22:09:44,850 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-244
+2025-09-04 22:09:44,850 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-244
+2025-09-04 22:09:44,853 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-280
+2025-09-04 22:09:44,853 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-280
+2025-09-04 22:09:44,892 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-240
+2025-09-04 22:09:44,892 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-240
+2025-09-04 22:09:44,893 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-278
+2025-09-04 22:09:44,893 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-278
+2025-09-04 22:09:44,898 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-224
+2025-09-04 22:09:44,899 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-224
+2025-09-04 22:09:44,909 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-239
+2025-09-04 22:09:44,909 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-239
+2025-09-04 22:09:44,916 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-264
+2025-09-04 22:09:44,917 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-264
+2025-09-04 22:09:44,949 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-195
+2025-09-04 22:09:44,949 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-195
+2025-09-04 22:09:44,976 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-243
+2025-09-04 22:09:44,976 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-243
+2025-09-04 22:09:44,983 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-277
+2025-09-04 22:09:44,983 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-277
+2025-09-04 22:09:44,990 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-202
+2025-09-04 22:09:44,990 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-202
+2025-09-04 22:09:45,000 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-262
+2025-09-04 22:09:45,000 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-262
+2025-09-04 22:09:45,063 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-222
+2025-09-04 22:09:45,063 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-222
+2025-09-04 22:09:45,077 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-279
+2025-09-04 22:09:45,078 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-279
+2025-09-04 22:09:45,115 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-265
+2025-09-04 22:09:45,115 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-265
+2025-09-04 22:09:45,127 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-255
+2025-09-04 22:09:45,127 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-255
+2025-09-04 22:09:45,133 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-178
+2025-09-04 22:09:45,133 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-178
+2025-09-04 22:09:45,166 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-214
+2025-09-04 22:09:45,166 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-214
+2025-09-04 22:09:45,188 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-284
+2025-09-04 22:09:45,188 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-284
+2025-09-04 22:09:45,195 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-281
+2025-09-04 22:09:45,195 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-281
+2025-09-04 22:09:45,198 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-215
+2025-09-04 22:09:45,198 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-215
+2025-09-04 22:09:45,220 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-275
+2025-09-04 22:09:45,220 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-275
+2025-09-04 22:09:45,228 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-238
+2025-09-04 22:09:45,228 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-238
+2025-09-04 22:09:45,240 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-285
+2025-09-04 22:09:45,240 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-285
+2025-09-04 22:09:45,255 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-223
+2025-09-04 22:09:45,255 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-223
+2025-09-04 22:09:45,275 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-260
+2025-09-04 22:09:45,275 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-260
+2025-09-04 22:09:45,311 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-258
+2025-09-04 22:09:45,311 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-258
+2025-09-04 22:09:45,318 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-269
+2025-09-04 22:09:45,318 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-269
+2025-09-04 22:09:45,346 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-287
+2025-09-04 22:09:45,346 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-287
+2025-09-04 22:09:45,409 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-257
+2025-09-04 22:09:45,409 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-257
+2025-09-04 22:09:45,448 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-263
+2025-09-04 22:09:45,449 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-263
+2025-09-04 22:09:45,467 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-297
+2025-09-04 22:09:45,467 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-297
+2025-09-04 22:09:45,481 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-229
+2025-09-04 22:09:45,481 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-229
+2025-09-04 22:09:45,488 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-256
+2025-09-04 22:09:45,488 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-256
+2025-09-04 22:09:45,513 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-294
+2025-09-04 22:09:45,513 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-294
+2025-09-04 22:09:45,556 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-270
+2025-09-04 22:09:45,556 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-270
+2025-09-04 22:09:45,634 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-233
+2025-09-04 22:09:45,634 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-233
+2025-09-04 22:09:45,708 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-266
+2025-09-04 22:09:45,708 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-266
+2025-09-04 22:09:45,709 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-298
+2025-09-04 22:09:45,709 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-298
+2025-09-04 22:09:45,768 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-268
+2025-09-04 22:09:45,768 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-268
+2025-09-04 22:09:45,793 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-237
+2025-09-04 22:09:45,793 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-237
+2025-09-04 22:09:45,839 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-248
+2025-09-04 22:09:45,839 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-248
+2025-09-04 22:09:45,855 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-296
+2025-09-04 22:09:45,855 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-296
+2025-09-04 22:09:45,871 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-267
+2025-09-04 22:09:45,871 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-267
+2025-09-04 22:09:45,889 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-292
+2025-09-04 22:09:45,889 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-292
+2025-09-04 22:09:45,966 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-290
+2025-09-04 22:09:45,966 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-290
+2025-09-04 22:09:45,985 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-276
+2025-09-04 22:09:45,985 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-276
+2025-09-04 22:09:45,991 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-271
+2025-09-04 22:09:45,991 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-271
+2025-09-04 22:09:46,023 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-254
+2025-09-04 22:09:46,023 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-254
+2025-09-04 22:09:46,052 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-299
+2025-09-04 22:09:46,052 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-299
+2025-09-04 22:09:46,063 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-274
+2025-09-04 22:09:46,063 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-274
+2025-09-04 22:09:46,126 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-259
+2025-09-04 22:09:46,126 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-259
+2025-09-04 22:09:46,132 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-291
+2025-09-04 22:09:46,132 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-291
+2025-09-04 22:09:46,133 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-272
+2025-09-04 22:09:46,133 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-272
+2025-09-04 22:09:46,244 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-282
+2025-09-04 22:09:46,244 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-282
+2025-09-04 22:09:46,267 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-288
+2025-09-04 22:09:46,268 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-288
+2025-09-04 22:09:46,378 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-300
+2025-09-04 22:09:46,378 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-300
+2025-09-04 22:09:46,393 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-295
+2025-09-04 22:09:46,393 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-295
+2025-09-04 22:09:46,555 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-286
+2025-09-04 22:09:46,555 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-286
+2025-09-04 22:09:46,672 INFO o.a.j.t.JMeterThread: Thread is done: Stress  Test 1-293
+2025-09-04 22:09:46,672 INFO o.a.j.t.JMeterThread: Thread finished: Stress  Test 1-293
+2025-09-04 22:09:46,672 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-09-04 22:09:46,672 INFO o.a.j.s.FileServer: Close: C:/Users/wolfo/OneDrive/Desktop/CURSOS/BOOTCAMP AUTOMATIZACION QA/Modulo 7/Actividad Modular 7/CSV_de_IDs_para_JSONPlaceholder.csv
+2025-09-04 22:09:46,675 INFO o.a.j.r.Summariser: summary =      0 in 00:00:00 = ******/s Avg:     0 Min: 9223372036854775807 Max: -9223372036854775808 Err:     0 (0.00%)
+2025-09-04 22:09:46,676 INFO o.a.j.JMeter: Generating Dashboard
+2025-09-04 22:09:46,676 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2025-09-04 22:09:46,696 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2025-09-04 22:09:47,260 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2025-09-04 22:09:47,260 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2025-09-04 22:09:47,261 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2025-09-04 22:09:47,261 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2025-09-04 22:09:47,277 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2025-09-04 22:09:47,279 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2025-09-04 22:09:47,279 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2025-09-04 22:09:47,279 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2025-09-04 22:09:47,390 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2025-09-04 22:09:47,391 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2025-09-04 22:09:47,392 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2025-09-04 22:09:47,392 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2025-09-04 22:09:47,449 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2025-09-04 22:09:47,450 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 63000 samples
+2025-09-04 22:09:47,450 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2025-09-04 22:09:47,450 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2025-09-04 22:09:47,450 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2025-09-04 22:09:47,454 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2025-09-04 22:09:47,454 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2025-09-04 22:09:47,454 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2025-09-04 22:09:47,459 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2025-09-04 22:09:47,460 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2025-09-04 22:09:47,460 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2025-09-04 22:09:47,460 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2025-09-04 22:09:47,460 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 270000 samples
+2025-09-04 22:09:47,460 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 54000 samples
+2025-09-04 22:09:47,460 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 18000 samples
+2025-09-04 22:09:47,462 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 18000 samples produced in 722ms on channel 0
+2025-09-04 22:09:47,462 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2025-09-04 22:09:47,543 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2025-09-04 22:09:47,543 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2025-09-04 22:09:47,543 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2025-09-04 22:09:47,544 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2025-09-04 22:09:47,544 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\Users\wolfo\OneDrive\Desktop\CURSOS\BOOTCAMP AUTOMATIZACION QA\Modulo 7\Actividad Modular 7\html-report-stress-test\statistics.json
+2025-09-04 22:09:47,595 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2025-09-04 22:09:47,599 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\Users\wolfo\OneDrive\Desktop\CURSOS\BOOTCAMP AUTOMATIZACION QA\Modulo 7\Actividad Modular 7\html-report-stress-test
+2025-09-04 22:09:47,751 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\Users\wolfo\OneDrive\Desktop\CURSOS\BOOTCAMP AUTOMATIZACION QA\Modulo 7\Actividad Modular 7\html-report-stress-test, creating folder structure
+2025-09-04 22:09:47,755 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\apache-jmeter-5.6.3\bin\report-template' to 'C:\Users\wolfo\OneDrive\Desktop\CURSOS\BOOTCAMP AUTOMATIZACION QA\Modulo 7\Actividad Modular 7\html-report-stress-test', got message: C:\Users\wolfo\OneDrive\Desktop\CURSOS\BOOTCAMP AUTOMATIZACION QA\Modulo 7\Actividad Modular 7\html-report-stress-test, found non empty folder with following content [C:\Users\wolfo\OneDrive\Desktop\CURSOS\BOOTCAMP AUTOMATIZACION QA\Modulo 7\Actividad Modular 7\html-report-stress-test\statistics.json], will be ignored
+2025-09-04 22:09:48,472 INFO o.a.j.JMeter: Dashboard generated
